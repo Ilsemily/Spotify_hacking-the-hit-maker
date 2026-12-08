@@ -32,5 +32,5 @@ El marco resume el potencial temprano a partir de cuatro ejes:
 4. **Contexto geográfico / regional**.
 
 ## Archivos del repositorio
-* [Ficha técnica del proyecto](./docs/ficha_tecnica_hacking_the_hit_maker.docx)
+* [Ficha técnica del proyecto](./docs/ficha_tecnica_hacking_the_hit_maker.pdf)
 * [Informe visual en Power BI (PDF)](./reports/hacking_the_hit_maker_informe_powerbi.pdf)
